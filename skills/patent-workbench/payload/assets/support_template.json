@@ -1,0 +1,44 @@
+{
+  "title": "【填写】发明创造名称",
+  "chain": {
+    "problem": "【填写】所要解决的技术问题",
+    "problem_source": "【填写】背景技术第[0004]段",
+    "means": "【填写】解决该问题的技术手段（与权利要求特征一致）",
+    "means_source": "【填写】具体实施方式第[0032]-[0045]段",
+    "effect": "【填写】客观技术效果",
+    "effect_source": "【填写】第[0046]段、表1实验数据"
+  },
+  "features": [
+    {
+      "claim": 1,
+      "independent": true,
+      "feature": "【填写】技术特征（与权利要求表述一致）",
+      "source": "【填写】说明书出处：章节/段落/附图标记",
+      "strength": "明确",
+      "note": ""
+    },
+    {
+      "claim": 1,
+      "independent": true,
+      "feature": "【示例】根据识别置信度调节曝光参数",
+      "source": "第[0036]段（仅一句描述）",
+      "strength": "弱",
+      "note": "缺实现细节，需补充"
+    },
+    {
+      "claim": 3,
+      "independent": false,
+      "feature": "【示例】曝光时间为 1/1000-1/200 s",
+      "source": "第[0041]段（仅 1/500 s 一例）",
+      "strength": "不足",
+      "note": "端点无实施例，需补例或收窄范围"
+    }
+  ],
+  "groups": {
+    "A1": "todo", "A2": "todo", "A3": "todo", "A4": "todo", "A5": "todo", "A6": "todo",
+    "A7": "todo", "A8": "todo", "A9": "todo", "A10": "todo", "A11": "todo", "A12": "todo",
+    "B1": "todo", "B2": "todo",
+    "C1": "todo", "C2": "todo", "C3": "todo", "C4": "todo", "C5": "todo", "C6": "todo", "C7": "todo",
+    "D1": "todo", "D2": "todo", "D3": "todo", "D4": "todo", "D5": "todo", "D6": "todo"
+  }
+}

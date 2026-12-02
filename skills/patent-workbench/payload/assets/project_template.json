@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "【填写】发明创造名称",
+    "applicant": "",
+    "inventor": "",
+    "search_date": "YYYY-MM-DD",
+    "type": "发明",
+    "risk": "中",
+    "conclusion": "【填写】一句话总体结论与建议动作"
+  },
+  "brief": {
+    "field": "",
+    "problem": "",
+    "solution": "",
+    "effects": []
+  },
+  "search": {
+    "databases": ["CNIPA 专利检索及分析系统", "Google Patents", "WIPO PATENTSCOPE"],
+    "ipc": [ { "code": "", "note": "" } ],
+    "keywords": { "core": [], "synonym": [], "upper": [], "lower": [], "functional": [] },
+    "logs": [
+      { "no": "S1", "db": "CNIPA", "query": "", "hits": 0, "read": 0, "picked": "" }
+    ],
+    "refs": [
+      {
+        "id": "D1", "pub": "", "title": "", "applicant": "", "date": "",
+        "ipc": "", "rel": "X", "impact": "", "url": ""
+      }
+    ],
+    "limitations": "【填写】未覆盖的数据库与非专利文献范围"
+  },
+  "patentability": {
+    "subject": { "result": "", "reason": "" },
+    "novelty": [ { "claim": "权1", "ref": "D1", "result": "", "reason": "" } ],
+    "inventive": {
+      "closest": "", "diff": "", "problem": "", "obvious": "", "result": "", "aux": ""
+    },
+    "utility": "",
+    "unity": ""
+  },
+  "claims": [],
+  "support": { "chain": {}, "features": [] },
+  "risks": [ { "level": "高", "item": "", "action": "" } ],
+  "todo": ["【填写】待核实事项"],
+  "anchors": [
+    { "article": "《专利法》第22条第2款", "point": "新颖性" },
+    { "article": "《专利法》第22条第3款", "point": "创造性" },
+    { "article": "《专利法》第26条第3款", "point": "说明书清楚完整 / 能够实现" },
+    { "article": "《专利法》第26条第4款", "point": "权利要求以说明书为依据" },
+    { "article": "《专利法》第31条", "point": "单一性" },
+    { "article": "《专利法》第33条", "point": "修改不超范围" },
+    { "article": "《专利法》第64条", "point": "保护范围以权利要求为准" },
+    { "article": "《专利法实施细则》第20条", "point": "说明书五部分" },
+    { "article": "《专利法实施细则》第23条", "point": "独立权利要求记载必要技术特征" },
+    { "article": "《专利法实施细则》第24条", "point": "独立权利要求前序部分+特征部分" },
+    { "article": "《专利法实施细则》第25条", "point": "从属权利要求引用规则" }
+  ]
+}

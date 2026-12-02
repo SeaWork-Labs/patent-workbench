@@ -1,0 +1,48 @@
+{
+  "title": "【填写】发明创造名称",
+  "glossary": {
+    "【规范术语】": ["规范术语", "可能混用的别名1", "可能混用的别名2"]
+  },
+  "claims": [
+    {
+      "no": 1,
+      "type": "independent",
+      "category": "产品",
+      "dependent_on": [],
+      "text": "一种……，包括……（前序部分），其特征在于，……（特征部分）。",
+      "features": ["必要技术特征A", "必要技术特征B", "区别技术特征C"]
+    },
+    {
+      "no": 2,
+      "type": "dependent",
+      "category": "",
+      "dependent_on": [1],
+      "text": "如权利要求1所述的……，其特征在于，……（结构具体化）。",
+      "features": ["附加特征D"]
+    },
+    {
+      "no": 3,
+      "type": "dependent",
+      "category": "",
+      "dependent_on": [2],
+      "text": "如权利要求2所述的……，其特征在于，……（参数范围，端点须有实施例支撑）。",
+      "features": ["数值范围特征"]
+    },
+    {
+      "no": 4,
+      "type": "independent",
+      "category": "方法",
+      "dependent_on": [],
+      "text": "一种……方法，包括如下步骤：……（须与产品权利要求的技术特征相对应，满足单一性）。",
+      "features": ["步骤S1", "步骤S2"]
+    },
+    {
+      "no": 5,
+      "type": "independent",
+      "category": "介质",
+      "dependent_on": [],
+      "text": "一种计算机可读存储介质，其上存储有计算机程序，该程序被处理器执行时实现如权利要求4所述的方法。",
+      "features": ["程序指令"]
+    }
+  ]
+}
